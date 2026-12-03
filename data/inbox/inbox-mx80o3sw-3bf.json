@@ -10,8 +10,29 @@
   "file": null,
   "note": null,
   "text": null,
-  "status": "pending",
+  "status": "done",
   "created_at": "2026-12-03T20:38:05.215Z",
   "recipe_id": null,
-  "fail_reason": null
+  "fail_reason": null,
+  "items_added": [
+    "Apples \u2014 HONEYCRISP ONLY (buy 5)",
+    "Bananas",
+    "2 avocados",
+    "Cucumbers and tomatoes",
+    "Cherry tomatoes",
+    "647 bread!",
+    "Tuna",
+    "Chulent for shabbos",
+    "Boneless and skinless dark meat pargiot SALE",
+    "Gallon of noahs milk",
+    "Noah's yogurt",
+    "Mommy's yogurt",
+    "Lipton tea",
+    "Cornflake breadcrumbs",
+    "Rice pilof boxes",
+    "2 cans hearts of palm Gefen SALE",
+    "Tuscanini Classic potato chips",
+    "CHANUKAH CANDLES!!! For us and Noah"
+  ],
+  "duplicates_skipped": 15
 }
