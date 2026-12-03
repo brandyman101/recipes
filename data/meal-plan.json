@@ -1252,7 +1252,7 @@
       "manualItems": [
         {
           "id": "mmwo70w0q0",
-          "text": "Aron's cut up sweet potatoes cubes — SALE",
+          "text": "Aron's cut up sweet potatoes cubes \u2014 SALE",
           "have": false,
           "updatedAt": 1795133635377,
           "updatedBy": "chat-replace",
@@ -1300,7 +1300,7 @@
         },
         {
           "id": "mmwo70w0q6",
-          "text": "Apples — HONEYCRISP ONLY ( this is different than what I normally ask for which is Macintosh) buy 5",
+          "text": "Apples \u2014 HONEYCRISP ONLY ( this is different than what I normally ask for which is Macintosh) buy 5",
           "have": false,
           "updatedAt": 1795133635377,
           "updatedBy": "chat-replace",
@@ -1332,7 +1332,7 @@
         },
         {
           "id": "mmwo70w0q10",
-          "text": "Pepper— Aron's diced mixed peppers -SALE",
+          "text": "Pepper\u2014 Aron's diced mixed peppers -SALE",
           "have": false,
           "updatedAt": 1795133635377,
           "updatedBy": "chat-replace",
@@ -1340,7 +1340,7 @@
         },
         {
           "id": "mmwo70w0q11",
-          "text": "Chicken combo drums and THIGHS— REGULAR CHICKEN PLEASE SALE",
+          "text": "Chicken combo drums and THIGHS\u2014 REGULAR CHICKEN PLEASE SALE",
           "have": false,
           "updatedAt": 1795133635377,
           "updatedBy": "chat-replace",
@@ -1488,7 +1488,7 @@
         },
         {
           "id": "mmwo87twx4",
-          "text": "Apples — HONEYCRISP ONLY ( this is different than what I normally ask for which is Macintosh) buy 5",
+          "text": "Apples \u2014 HONEYCRISP ONLY ( this is different than what I normally ask for which is Macintosh) buy 5",
           "have": false,
           "updatedAt": 1795133635377,
           "updatedBy": "photo-list"
@@ -1531,7 +1531,7 @@
         },
         {
           "id": "mmwo87twx8",
-          "text": "Pepper— Aron's diced mixed peppers -SALE",
+          "text": "Pepper\u2014 Aron's diced mixed peppers -SALE",
           "have": true,
           "updatedAt": 1795135663673,
           "updatedBy": "smwo8itlo3j2h5x",
@@ -1543,7 +1543,7 @@
         },
         {
           "id": "mmwo87twx9",
-          "text": "Aron's cut up sweet potatoes cubes — SALE",
+          "text": "Aron's cut up sweet potatoes cubes \u2014 SALE",
           "have": true,
           "updatedAt": 1795135666008,
           "updatedBy": "smwo8itlo3j2h5x",
@@ -1581,7 +1581,7 @@
         },
         {
           "id": "mmwo87twx13",
-          "text": "Chicken combo drums and THIGHS— REGULAR CHICKEN PLEASE SALE",
+          "text": "Chicken combo drums and THIGHS\u2014 REGULAR CHICKEN PLEASE SALE",
           "have": false,
           "updatedAt": 1795133635377,
           "updatedBy": "photo-list"
@@ -1732,6 +1732,236 @@
       ],
       "haveGenerated": [],
       "optionalPromoted": []
+    },
+    "2026-11-29": {
+      "days": [
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": ""
+          }
+        }
+      ],
+      "manualItems": [
+        {
+          "id": "m1a23dbcec600",
+          "text": "Apples \u2014 HONEYCRISP ONLY (buy 5)",
+          "have": false,
+          "updatedAt": 1796332121184,
+          "updatedBy": "photo-list"
+        },
+        {
+          "id": "m1a23dbcec601",
+          "text": "Bananas",
+          "have": false,
+          "updatedAt": 1796332121184,
+          "updatedBy": "photo-list"
+        },
+        {
+          "id": "m1a23dbcec602",
+          "text": "2 avocados",
+          "have": false,
+          "updatedAt": 1796332121184,
+          "updatedBy": "photo-list"
+        },
+        {
+          "id": "m1a23dbcec603",
+          "text": "Cucumbers and tomatoes",
+          "have": false,
+          "updatedAt": 1796332121184,
+          "updatedBy": "photo-list"
+        },
+        {
+          "id": "m1a23dbcec604",
+          "text": "Cherry tomatoes",
+          "have": false,
+          "updatedAt": 1796332121184,
+          "updatedBy": "photo-list"
+        },
+        {
+          "id": "m1a23dbcec605",
+          "text": "647 bread!",
+          "have": false,
+          "updatedAt": 1796332121184,
+          "updatedBy": "photo-list"
+        },
+        {
+          "id": "m1a23dbcec606",
+          "text": "Tuna",
+          "have": false,
+          "updatedAt": 1796332121184,
+          "updatedBy": "photo-list"
+        },
+        {
+          "id": "m1a23dbcec607",
+          "text": "Chulent for shabbos",
+          "have": false,
+          "updatedAt": 1796332121184,
+          "updatedBy": "photo-list"
+        },
+        {
+          "id": "m1a23dbcec608",
+          "text": "Boneless and skinless dark meat pargiot SALE",
+          "have": false,
+          "updatedAt": 1796332121184,
+          "updatedBy": "photo-list"
+        },
+        {
+          "id": "m1a23dbcec609",
+          "text": "Gallon of noahs milk",
+          "have": false,
+          "updatedAt": 1796332121184,
+          "updatedBy": "photo-list"
+        },
+        {
+          "id": "m1a23dbcec6010",
+          "text": "Noah's yogurt",
+          "have": false,
+          "updatedAt": 1796332121184,
+          "updatedBy": "photo-list"
+        },
+        {
+          "id": "m1a23dbcec6011",
+          "text": "Mommy's yogurt",
+          "have": false,
+          "updatedAt": 1796332121184,
+          "updatedBy": "photo-list"
+        },
+        {
+          "id": "m1a23dbcec6012",
+          "text": "Lipton tea",
+          "have": false,
+          "updatedAt": 1796332121184,
+          "updatedBy": "photo-list"
+        },
+        {
+          "id": "m1a23dbcec6013",
+          "text": "Cornflake breadcrumbs",
+          "have": false,
+          "updatedAt": 1796332121184,
+          "updatedBy": "photo-list"
+        },
+        {
+          "id": "m1a23dbcec6014",
+          "text": "Rice pilof boxes",
+          "have": false,
+          "updatedAt": 1796332121184,
+          "updatedBy": "photo-list"
+        },
+        {
+          "id": "m1a23dbcec6015",
+          "text": "2 cans hearts of palm Gefen SALE",
+          "have": false,
+          "updatedAt": 1796332121184,
+          "updatedBy": "photo-list"
+        },
+        {
+          "id": "m1a23dbcec6016",
+          "text": "Tuscanini Classic potato chips",
+          "have": false,
+          "updatedAt": 1796332121184,
+          "updatedBy": "photo-list"
+        },
+        {
+          "id": "m1a23dbcec6017",
+          "text": "CHANUKAH CANDLES!!! For us and Noah",
+          "have": false,
+          "updatedAt": 1796332121184,
+          "updatedBy": "photo-list"
+        }
+      ]
     }
   }
 }
