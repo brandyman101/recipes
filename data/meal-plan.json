@@ -1252,7 +1252,7 @@
       "manualItems": [
         {
           "id": "mmwo70w0q0",
-          "text": "Aron's cut up sweet potatoes cubes \u2014 SALE",
+          "text": "Aron's cut up sweet potatoes cubes — SALE",
           "have": false,
           "updatedAt": 1795133635377,
           "updatedBy": "chat-replace",
@@ -1300,7 +1300,7 @@
         },
         {
           "id": "mmwo70w0q6",
-          "text": "Apples \u2014 HONEYCRISP ONLY ( this is different than what I normally ask for which is Macintosh) buy 5",
+          "text": "Apples — HONEYCRISP ONLY ( this is different than what I normally ask for which is Macintosh) buy 5",
           "have": false,
           "updatedAt": 1795133635377,
           "updatedBy": "chat-replace",
@@ -1332,7 +1332,7 @@
         },
         {
           "id": "mmwo70w0q10",
-          "text": "Pepper\u2014 Aron's diced mixed peppers -SALE",
+          "text": "Pepper— Aron's diced mixed peppers -SALE",
           "have": false,
           "updatedAt": 1795133635377,
           "updatedBy": "chat-replace",
@@ -1340,7 +1340,7 @@
         },
         {
           "id": "mmwo70w0q11",
-          "text": "Chicken combo drums and THIGHS\u2014 REGULAR CHICKEN PLEASE SALE",
+          "text": "Chicken combo drums and THIGHS— REGULAR CHICKEN PLEASE SALE",
           "have": false,
           "updatedAt": 1795133635377,
           "updatedBy": "chat-replace",
@@ -1488,7 +1488,7 @@
         },
         {
           "id": "mmwo87twx4",
-          "text": "Apples \u2014 HONEYCRISP ONLY ( this is different than what I normally ask for which is Macintosh) buy 5",
+          "text": "Apples — HONEYCRISP ONLY ( this is different than what I normally ask for which is Macintosh) buy 5",
           "have": false,
           "updatedAt": 1795133635377,
           "updatedBy": "photo-list"
@@ -1531,7 +1531,7 @@
         },
         {
           "id": "mmwo87twx8",
-          "text": "Pepper\u2014 Aron's diced mixed peppers -SALE",
+          "text": "Pepper— Aron's diced mixed peppers -SALE",
           "have": true,
           "updatedAt": 1795135663673,
           "updatedBy": "smwo8itlo3j2h5x",
@@ -1543,7 +1543,7 @@
         },
         {
           "id": "mmwo87twx9",
-          "text": "Aron's cut up sweet potatoes cubes \u2014 SALE",
+          "text": "Aron's cut up sweet potatoes cubes — SALE",
           "have": true,
           "updatedAt": 1795135666008,
           "updatedBy": "smwo8itlo3j2h5x",
@@ -1581,7 +1581,7 @@
         },
         {
           "id": "mmwo87twx13",
-          "text": "Chicken combo drums and THIGHS\u2014 REGULAR CHICKEN PLEASE SALE",
+          "text": "Chicken combo drums and THIGHS— REGULAR CHICKEN PLEASE SALE",
           "have": false,
           "updatedAt": 1795133635377,
           "updatedBy": "photo-list"
@@ -1837,7 +1837,7 @@
       "manualItems": [
         {
           "id": "m1a23dbcec600",
-          "text": "Apples \u2014 HONEYCRISP ONLY (buy 5)",
+          "text": "Apples — HONEYCRISP ONLY (buy 5)",
           "have": false,
           "updatedAt": 1796332121184,
           "updatedBy": "photo-list"
@@ -1957,11 +1957,18 @@
         {
           "id": "m1a23dbcec6017",
           "text": "CHANUKAH CANDLES!!! For us and Noah",
-          "have": false,
-          "updatedAt": 1796332121184,
-          "updatedBy": "photo-list"
+          "have": true,
+          "updatedAt": 1796348889075,
+          "updatedBy": "smx8bqxo2v6wdci",
+          "haveSession": "smx8bqxo2v6wdci",
+          "haveAt": 1796348889075,
+          "haveSessions": [
+            "smx8bqxo2v6wdci"
+          ]
         }
-      ]
+      ],
+      "haveGenerated": [],
+      "optionalPromoted": []
     }
   }
 }
