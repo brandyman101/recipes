@@ -1933,16 +1933,26 @@
         {
           "id": "m1a23dbcec6010",
           "text": "Noah's yogurt",
-          "have": false,
-          "updatedAt": 1796332121184,
-          "updatedBy": "photo-list"
+          "have": true,
+          "updatedAt": 1796349516708,
+          "updatedBy": "smx8bqxo2v6wdci",
+          "haveSession": "smx8bqxo2v6wdci",
+          "haveAt": 1796349516708,
+          "haveSessions": [
+            "smx8bqxo2v6wdci"
+          ]
         },
         {
           "id": "m1a23dbcec6011",
           "text": "Mommy's yogurt",
-          "have": false,
-          "updatedAt": 1796332121184,
-          "updatedBy": "photo-list"
+          "have": true,
+          "updatedAt": 1796349517504,
+          "updatedBy": "smx8bqxo2v6wdci",
+          "haveSession": "smx8bqxo2v6wdci",
+          "haveAt": 1796349517504,
+          "haveSessions": [
+            "smx8bqxo2v6wdci"
+          ]
         },
         {
           "id": "m1a23dbcec6012",
