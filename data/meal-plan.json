@@ -2010,9 +2010,14 @@
         {
           "id": "m1a23dbcec6016",
           "text": "Tuscanini Classic potato chips",
-          "have": false,
-          "updatedAt": 1796332121184,
-          "updatedBy": "photo-list"
+          "have": true,
+          "updatedAt": 1796349998279,
+          "updatedBy": "smx8bqxo2v6wdci",
+          "haveSession": "smx8bqxo2v6wdci",
+          "haveAt": 1796349998279,
+          "haveSessions": [
+            "smx8bqxo2v6wdci"
+          ]
         },
         {
           "id": "m1a23dbcec6017",
