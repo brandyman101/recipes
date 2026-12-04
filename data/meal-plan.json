@@ -1852,9 +1852,14 @@
         {
           "id": "m1a23dbcec602",
           "text": "2 avocados",
-          "have": false,
-          "updatedAt": 1796332121184,
-          "updatedBy": "photo-list"
+          "have": true,
+          "updatedAt": 1796349165268,
+          "updatedBy": "smx8bqxo2v6wdci",
+          "haveSession": "smx8bqxo2v6wdci",
+          "haveAt": 1796349165268,
+          "haveSessions": [
+            "smx8bqxo2v6wdci"
+          ]
         },
         {
           "id": "m1a23dbcec603",
