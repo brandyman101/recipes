@@ -1981,9 +1981,14 @@
         {
           "id": "m1a23dbcec6014",
           "text": "Rice pilof boxes",
-          "have": false,
-          "updatedAt": 1796332121184,
-          "updatedBy": "photo-list"
+          "have": true,
+          "updatedAt": 1796349638828,
+          "updatedBy": "smx8bqxo2v6wdci",
+          "haveSession": "smx8bqxo2v6wdci",
+          "haveAt": 1796349638828,
+          "haveSessions": [
+            "smx8bqxo2v6wdci"
+          ]
         },
         {
           "id": "m1a23dbcec6015",
