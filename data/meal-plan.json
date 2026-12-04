@@ -1893,9 +1893,14 @@
         {
           "id": "m1a23dbcec605",
           "text": "647 bread!",
-          "have": false,
-          "updatedAt": 1796332121184,
-          "updatedBy": "photo-list"
+          "have": true,
+          "updatedAt": 1796349590211,
+          "updatedBy": "smx8bqxo2v6wdci",
+          "haveSession": "smx8bqxo2v6wdci",
+          "haveAt": 1796349590211,
+          "haveSessions": [
+            "smx8bqxo2v6wdci"
+          ]
         },
         {
           "id": "m1a23dbcec606",
