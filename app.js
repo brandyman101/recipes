@@ -1383,7 +1383,10 @@ function shoppingListHTML() {
     '<button class="btn secondary" id="shop-add" type="button">Add</button></div>';
   html += '<div style="margin-top:.6rem"><button class="btn secondary" id="shop-copy" type="button">Copy list</button> ' +
     '<button class="btn secondary" id="shop-photo-btn" type="button">📷 Add from photos</button></div>';
-  html += '<div class="form-hint no-print" id="shop-photo-hint" style="margin-top:.35rem">Photos of a typed or handwritten list — pick as many as you like (up to 6). The items are read and added here within about 30 minutes.</div>';
+  html += '<label class="no-print" style="display:flex;align-items:flex-start;gap:.5rem;margin-top:.65rem;font-weight:600;cursor:pointer">' +
+    '<input type="checkbox" id="shop-fill-arons-cart" style="margin-top:.2rem"> ' +
+    '<span>🛒 Also fill my Aron’s cart with the new items from this list</span></label>';
+  html += '<div class="form-hint no-print" id="shop-photo-hint" style="margin-top:.35rem">Photos of a typed or handwritten list — pick as many as you like (up to 6). The items are read and added here within about 30 minutes. Leave the box unchecked if you only want the list updated; check it when you want the new items put in your Aron’s cart for pickup. You still review and check out yourself.</div>';
   return html;
 }
 
@@ -4013,6 +4016,11 @@ let mealPlanSavedAt = 0;
 async function persistWeek(key, statusEl, done) {
   mealPlanSaving = true;
   try {
+    // Don't let a stale page erase opt-in Aron's cart-fill markers.
+    try {
+      const live = await fetchLiveMealPlan();
+      if (live && live.weeks && live.weeks[key]) mergeCartFilledIds(getWeek(key), live.weeks[key]);
+    } catch (e) { /* save with local state if the live read fails */ }
     await ghPut('data/meal-plan.json', JSON.stringify(mealPlan, null, 2), 'Update meal plan: ' + key);
     toast('Saved — the site rebuilds in about a minute.');
     if (done) done();
@@ -4144,6 +4152,14 @@ function mergeSkipSpices(target, source) {
   }
   return target;
 }
+function mergeCartFilledIds(target, source) {
+  const ids = new Set([
+    ...(Array.isArray(target.aronsCartFilledManualItemIds) ? target.aronsCartFilledManualItemIds : []),
+    ...(Array.isArray(source && source.aronsCartFilledManualItemIds) ? source.aronsCartFilledManualItemIds : [])
+  ]);
+  if (ids.size) target.aronsCartFilledManualItemIds = [...ids];
+  return target;
+}
 // Merge shopping state from `source` week into `target` week (in place).
 // Used everywhere we combine local + server state. Merges are timestamp-
 // and tombstone-aware: concurrent "have" marks from two devices still
@@ -4157,6 +4173,8 @@ function mergeWeekState(target, source) {
   }
   // Merge optional promotions (union) so a promotion isn't lost in sync.
   target.optionalPromoted = mergePromoted(target.optionalPromoted, source.optionalPromoted);
+  // Preserve which uploaded-list items already went into the Aron's cart.
+  mergeCartFilledIds(target, source);
   mergeSkipSpices(target, source);
   return target;
 }
@@ -4247,6 +4265,8 @@ async function pollShopServer() {
     localWeek.manualItems = mergeManualItems(localWeek.manualItems, serverWeek.manualItems);
     // Merge optional promotions (timestamp-aware: un-promotes survive)
     localWeek.optionalPromoted = mergePromoted(localWeek.optionalPromoted, serverWeek.optionalPromoted);
+    // Preserve opt-in Aron's cart fills so Thursday doesn't duplicate them.
+    mergeCartFilledIds(localWeek, serverWeek);
     // Merge conflict acks
     if (serverWeek.conflictAcked) {
       localWeek.conflictAcked = { ...(localWeek.conflictAcked || {}), ...serverWeek.conflictAcked };
@@ -4782,11 +4802,14 @@ async function resizeImageToB64(file) {
 
 async function sendShopListPhotos(files) {
   const setHint = t => { const h = $('#shop-photo-hint'); if (h) h.textContent = t; };
+  const cartToggle = $('#shop-fill-arons-cart');
+  const fillCart = !!(cartToggle && cartToggle.checked);
   const list = Array.from(files || []).slice(0, SHOP_PHOTO_MAX);
   if (!list.length) return;
   if ((files || []).length > SHOP_PHOTO_MAX) toast('Only the first ' + SHOP_PHOTO_MAX + ' photos were sent.');
   const plural = list.length > 1;
-  setHint('Sending ' + list.length + (plural ? ' photos…' : ' photo…'));
+  setHint('Sending ' + list.length + (plural ? ' photos…' : ' photo…') +
+    (fillCart ? ' Aron’s cart fill is on for this list.' : ''));
   try {
     const id = 'inbox-' + Date.now().toString(36) + '-' + Math.floor(Math.random() * 1e4).toString(36);
     const paths = [];
@@ -4798,6 +4821,7 @@ async function sendShopListPhotos(files) {
     }
     const entry = {
       id, type: 'shopping-list', url: null, image: paths[0], images: paths, file: null, note: null, text: null,
+      fill_cart: fillCart,
       status: 'pending', created_at: new Date().toISOString(),
       recipe_id: null, fail_reason: null
     };
@@ -4806,8 +4830,10 @@ async function sendShopListPhotos(files) {
     try { idx = JSON.parse((await ghGet('data/inbox/index.json')).text); } catch (e) { idx = []; }
     idx.push(entry);
     await ghPut('data/inbox/index.json', JSON.stringify(idx, null, 2), 'Inbox index ' + id);
-    setHint((plural ? 'Photos' : 'Photo') + ' sent — the items will be added to this list within about 30 minutes.');
-    toast('List photo' + (plural ? 's' : '') + ' sent!');
+    setHint((plural ? 'Photos' : 'Photo') + ' sent — the items will be added to this list within about 30 minutes.' +
+      (fillCart ? ' Then the new items will be put in your Aron’s cart; you’ll get a message when it’s ready to review.' : ''));
+    if (cartToggle) cartToggle.checked = false;
+    toast(fillCart ? 'List sent — Aron’s cart fill is on!' : 'List photo' + (plural ? 's' : '') + ' sent!');
   } catch (e) {
     setHint('Couldn’t send ' + (plural ? 'those photos' : 'that photo') + ': ' + (e.message || e) + ' — try again.');
   }
