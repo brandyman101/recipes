@@ -7,12 +7,12 @@
    - Bridge GETs (recipe data) are network-first with a cache fallback,
      so the last-loaded recipes still show offline.
    - POSTs are never cached and always go to the network. */
-var CACHE = 'brandel-recipes-v20261214a';
+var CACHE = 'brandel-recipes-v20261216a';
 var SHELL = [
   './',
   'index.html',
   'styles.css?v=20261125c',
-  'app.js?v=20261214a',
+  'app.js?v=20261216a',
   'manifest.json',
   'assets/images/logo-v2-192.png',
   'assets/images/logo-v2-512.png',
