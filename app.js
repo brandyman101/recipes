@@ -2888,10 +2888,13 @@ async function renderRecipe(app, id) {
 }
 
 /* PDF URL for a recipe: explicit r.pdf wins; otherwise every complete recipe
-   (has ingredients) has a Recipe Press PDF at pdfs/<id>.pdf by convention. */
+   (has ingredients) has a Recipe Press PDF at pdfs/<id>.pdf by convention.
+   The ?v= busts phone/service-worker caches when PDFs are re-pressed
+   (2026-12-14 logo re-press; bump this whenever all PDFs change). */
+const PDF_VERSION = '20261214';
 function pdfUrl(r) {
-  if (r.pdf) return r.pdf;
-  if (r.id && r.ingredients && r.ingredients.length) return 'pdfs/' + r.id + '.pdf';
+  if (r.pdf) return r.pdf + '?v=' + PDF_VERSION;
+  if (r.id && r.ingredients && r.ingredients.length) return 'pdfs/' + r.id + '.pdf?v=' + PDF_VERSION;
   return null;
 }
 
