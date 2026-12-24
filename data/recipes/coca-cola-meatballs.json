@@ -137,7 +137,16 @@
         }
       ],
       "reasoning": "Edit request: shape meatballs loosely, don't pack too tight or they'll be too dense; can add a little more water to make them softer"
+    },
+    {
+      "ts": "2026-12-24T23:42:05.212Z",
+      "actor": "sous-chef",
+      "action": "re-press",
+      "changes": [
+        "PDF regenerated"
+      ],
+      "reasoning": "pdf_stale was true (photo replaced / recipe edited)"
     }
   ],
-  "pdf_stale": true
+  "pdf_stale": false
 }
