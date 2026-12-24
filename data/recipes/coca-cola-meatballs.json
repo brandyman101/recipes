@@ -94,7 +94,7 @@
   ],
   "instructions": [
     "Pre-heat the oven to 180 deg C (350 deg F). Spray a 20 x 30cm (8 x 12 inch) oven dish with cooking spray.",
-    "In a large mixing bowl, combine the beef, breadcrumbs, egg, water, half of the chopped onion, half of the green bell pepper (if using), half the salt and half the black pepper. Mix well and form into balls. Place in a single layer on the prepared oven dish.",
+    "In a large mixing bowl, combine the beef, breadcrumbs, egg, water, half of the chopped onion, half of the green bell pepper (if using), half the salt and half the black pepper. Mix well and form loosely into balls — don't pack them too tight, otherwise they'll be too dense. You can also add a little bit more water to make them softer. Place in a single layer on the prepared oven dish.",
     "In a small bowl, mix together the remaining onion, salt, and pepper. Add the garlic, tomato sauce, Coca-Cola, Worcestershire sauce, and the green bell pepper. Pour over the meatballs.",
     "Bake 50-60 minutes (turning twice) until the sauce is bubbly and the meatballs are fully cooked."
   ],
@@ -119,6 +119,25 @@
         "Created recipe"
       ],
       "reasoning": "Initial intake"
+    },
+    {
+      "ts": "2026-12-24T23:39:19.579Z",
+      "actor": "sous-chef",
+      "action": "edit",
+      "changes": [
+        {
+          "field": "instructions",
+          "from": "4 items (Pre-heat the oven to 180 deg C (350 deg ; In a large mixing bowl, combine the beef; In a small bowl, mix together the remain; …)",
+          "to": "4 items (Pre-heat the oven to 180 deg C (350 deg ; In a large mixing bowl, combine the beef; In a small bowl, mix together the remain; …)"
+        },
+        {
+          "field": "pdf_stale",
+          "from": null,
+          "to": true
+        }
+      ],
+      "reasoning": "Edit request: shape meatballs loosely, don't pack too tight or they'll be too dense; can add a little more water to make them softer"
     }
-  ]
+  ],
+  "pdf_stale": true
 }
