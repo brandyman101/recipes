@@ -550,10 +550,11 @@
   },
   {
     "id": "inbox-my27aqny-6p4o",
-    "status": "pending",
+    "status": "done",
     "type": "edit",
     "edit_target": "coca-cola-meatballs",
     "created_at": "2026-12-24T23:36:40.318Z",
-    "text": "When shaping the meatballs, make it loose and don’t pack it too tight otherwise it’ll be too dense you can also add a little bit more water "
+    "text": "When shaping the meatballs, make it loose and don’t pack it too tight otherwise it’ll be too dense you can also add a little bit more water ",
+    "recipe_id": "coca-cola-meatballs"
   }
 ]
