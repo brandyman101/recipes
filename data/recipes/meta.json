@@ -776,5 +776,56 @@
     "tags_need_review": false,
     "photo_generated": false,
     "search_text": "israeli-style corn pickle salad pareve salads corn pickles red bell pepper red onion parsley mayonnaise no-cook"
+  },
+  {
+    "id": "lemon-garlic-green-beans",
+    "title": "Lemon Garlic Green Beans",
+    "banner_image": "assets/images/lemon-garlic-green-beans.jpg",
+    "kosher_status": "pareve",
+    "kosher_for_passover": false,
+    "categories": [
+      "Side Dishes"
+    ],
+    "tags": [
+      "lemon",
+      "garlic",
+      "green beans",
+      "side dish",
+      "healthy snack",
+      "cold"
+    ],
+    "prep_minutes": 10,
+    "cook_minutes": 10,
+    "servings": "4",
+    "leftover_friendly": true,
+    "tags_need_review": false,
+    "photo_generated": false,
+    "search_text": "lemon garlic green beans pareve side dishes lemon garlic olive oil cold healthy snack"
+  },
+  {
+    "id": "sticky-apricot-dijon-chicken",
+    "title": "Sticky Apricot Dijon Chicken",
+    "banner_image": "assets/images/sticky-apricot-dijon-chicken.jpg",
+    "kosher_status": "meat",
+    "kosher_for_passover": false,
+    "categories": [
+      "Main Dishes",
+      "Meat & Poultry"
+    ],
+    "tags": [
+      "apricot",
+      "dijon",
+      "chicken thighs",
+      "drumsticks",
+      "baked chicken",
+      "sticky glaze"
+    ],
+    "prep_minutes": 10,
+    "cook_minutes": 65,
+    "servings": "6-8 pieces",
+    "leftover_friendly": true,
+    "tags_need_review": false,
+    "photo_generated": false,
+    "search_text": "sticky apricot dijon chicken meat main dishes meat poultry chicken thighs drumsticks apricot preserves dijon mustard soy sauce baked"
   }
 ]
