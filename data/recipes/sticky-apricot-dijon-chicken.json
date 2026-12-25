@@ -1,0 +1,160 @@
+{
+  "id": "sticky-apricot-dijon-chicken",
+  "title": "Sticky Apricot Dijon Chicken",
+  "kosher_status": "meat",
+  "kosher_for_passover": false,
+  "categories": [
+    "Main Dishes",
+    "Meat & Poultry"
+  ],
+  "prep_minutes": 10,
+  "cook_minutes": 65,
+  "servings": "6-8 pieces",
+  "ingredients": [
+    {
+      "section": "Chicken",
+      "items": [
+        {
+          "qty": "6-8",
+          "unit": "",
+          "item": "bone-in skin-on chicken thighs and drumsticks",
+          "prep": ""
+        },
+        {
+          "qty": "2",
+          "unit": "tbsp",
+          "item": "olive oil",
+          "prep": ""
+        },
+        {
+          "qty": "1",
+          "unit": "tsp",
+          "item": "paprika",
+          "prep": ""
+        },
+        {
+          "qty": "1",
+          "unit": "tsp",
+          "item": "garlic powder",
+          "prep": ""
+        },
+        {
+          "qty": "1/2",
+          "unit": "tsp",
+          "item": "onion powder",
+          "prep": ""
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "salt and black pepper",
+          "prep": ""
+        }
+      ]
+    },
+    {
+      "section": "Apricot sauce",
+      "items": [
+        {
+          "qty": "3/4",
+          "unit": "cup",
+          "item": "apricot preserves",
+          "prep": ""
+        },
+        {
+          "qty": "2",
+          "unit": "tbsp",
+          "item": "soy sauce",
+          "prep": ""
+        },
+        {
+          "qty": "2",
+          "unit": "tbsp",
+          "item": "Dijon mustard",
+          "prep": ""
+        },
+        {
+          "qty": "3",
+          "unit": "cloves",
+          "item": "garlic",
+          "prep": "minced"
+        },
+        {
+          "qty": "1",
+          "unit": "tbsp",
+          "item": "lemon juice",
+          "prep": ""
+        },
+        {
+          "qty": "1",
+          "unit": "tbsp",
+          "item": "brown sugar",
+          "prep": "for extra sweetness",
+          "optional": true
+        },
+        {
+          "qty": "1",
+          "unit": "package",
+          "item": "kosher onion soup mix",
+          "prep": "adds savory flavor",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "instructions": [
+    "Preheat the oven to 375°F.",
+    "Pat the chicken dry with paper towels.",
+    "Arrange chicken in a large baking dish, skin side up.",
+    "Rub chicken with olive oil, paprika, garlic powder, onion powder, salt, and pepper.",
+    "In a bowl, whisk together the apricot preserves, soy sauce, Dijon mustard, garlic, lemon juice, brown sugar, and onion soup mix (if using).",
+    "Pour the sauce over and around the chicken.",
+    "Cover loosely with foil and bake for 30 minutes.",
+    "Remove the foil, baste generously with the sauce, and bake uncovered for another 25-35 minutes.",
+    "Broil for 2-3 minutes at the end to caramelize the glaze. Watch closely to prevent burning."
+  ],
+  "tips": [
+    {
+      "title": "Preserves, not jelly",
+      "text": "Use apricot preserves rather than jelly; the fruit pieces add texture. The optional brown sugar can be left out the first time — the preserves are already sweet."
+    },
+    {
+      "title": "Go easy on salt",
+      "text": "Soy sauce and onion soup mix are already salty. If the sauce gets too thick, stir in 2-3 tbsp water; for crispier skin, keep the chicken uncovered for the final portion of baking."
+    },
+    {
+      "title": "Food safety",
+      "text": "Cook until the thickest part reaches at least 165°F without touching bone; pieces may finish at different times."
+    }
+  ],
+  "tags": [
+    "apricot",
+    "dijon",
+    "chicken thighs",
+    "drumsticks",
+    "baked chicken",
+    "sticky glaze"
+  ],
+  "notes": "Sweet, savory, slightly tangy. Oven-baked bone-in thighs and drumsticks. Serve with roasted baby potatoes, basmati rice, roasted carrots, or garlic green beans. The submitted photo was a recipe screenshot, so the banner is a web photo of apricot-glazed chicken thighs.",
+  "source": "Submitted recipe screenshot",
+  "banner_image": "assets/images/sticky-apricot-dijon-chicken.jpg",
+  "pdf": "pdfs/sticky-apricot-dijon-chicken.pdf",
+  "leftover_friendly": true,
+  "tags_need_review": false,
+  "photo_generated": false,
+  "needs_kosher_review": false,
+  "kosher_review_notes": "",
+  "pairings": [],
+  "search_text": "sticky apricot dijon chicken meat main dishes meat poultry chicken thighs drumsticks apricot preserves dijon mustard soy sauce baked",
+  "history": [
+    {
+      "ts": "2026-12-25T18:17:59.301Z",
+      "actor": "sous-chef",
+      "action": "intake",
+      "changes": [
+        "Created recipe"
+      ],
+      "reasoning": "Initial intake"
+    }
+  ]
+}
