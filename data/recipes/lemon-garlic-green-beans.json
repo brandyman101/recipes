@@ -1,0 +1,88 @@
+{
+  "id": "lemon-garlic-green-beans",
+  "title": "Lemon Garlic Green Beans",
+  "kosher_status": "pareve",
+  "kosher_for_passover": false,
+  "categories": [
+    "Side Dishes"
+  ],
+  "prep_minutes": 10,
+  "cook_minutes": 10,
+  "servings": "4",
+  "ingredients": [
+    {
+      "section": "Lemon Garlic Green Beans",
+      "items": [
+        {
+          "qty": "1 1/2",
+          "unit": "lb",
+          "item": "fresh thin green beans",
+          "prep": "trimmed"
+        },
+        {
+          "qty": "2",
+          "unit": "tbsp",
+          "item": "olive oil",
+          "prep": ""
+        },
+        {
+          "qty": "3",
+          "unit": "cloves",
+          "item": "garlic",
+          "prep": "freshly minced"
+        },
+        {
+          "qty": "1",
+          "unit": "",
+          "item": "lemon",
+          "prep": "zested and juiced"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "garlic salt and black pepper",
+          "prep": "to taste",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "instructions": [
+    "Bring a large pot of water to a boil. Add the green beans and cook about 3 minutes, until they begin to soften but stay bright green and crisp.",
+    "Drain and transfer to a bowl of ice water. Let them cool completely, then drain well.",
+    "Whisk together the olive oil, garlic, lemon juice, lemon zest, salt, and black pepper.",
+    "Toss the green beans in the sauce until every bean is coated.",
+    "Serve cold. Enjoy!"
+  ],
+  "tips": [],
+  "tags": [
+    "lemon",
+    "garlic",
+    "green beans",
+    "side dish",
+    "healthy snack",
+    "cold"
+  ],
+  "notes": "An amazing side dish and perfect healthy snack. The submitted photo was an Instagram screenshot, so the banner is a web photo of lemon garlic green beans.",
+  "source": "Instagram @ashleyeliyahu2.0 (screenshot submitted)",
+  "banner_image": "assets/images/lemon-garlic-green-beans.jpg",
+  "pdf": "pdfs/lemon-garlic-green-beans.pdf",
+  "leftover_friendly": true,
+  "tags_need_review": false,
+  "photo_generated": false,
+  "needs_kosher_review": false,
+  "kosher_review_notes": "",
+  "pairings": [],
+  "search_text": "lemon garlic green beans pareve side dishes lemon garlic olive oil cold healthy snack",
+  "history": [
+    {
+      "ts": "2026-12-25T18:17:52.967Z",
+      "actor": "sous-chef",
+      "action": "intake",
+      "changes": [
+        "Created recipe"
+      ],
+      "reasoning": "Initial intake"
+    }
+  ]
+}
